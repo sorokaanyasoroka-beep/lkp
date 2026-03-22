@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  /* Design tokens from Figma */
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #fafafc;
+  --color-bg-accent: #5b65dd;
+  --color-bg-accent-subtle: #eeeefc;
+  --color-content-primary: #1d1d1d;
+  --color-content-secondary: #8e8e8e;
+  --color-content-accent: #5b65dd;
+  --color-stroke-primary: #e8e8f6;
+  --color-badge-violet: #ede9fe;
+  --color-badge-emerald: #d0fae5;
+  --color-badge-rose: #ffe4e6;
+  --color-badge-sky: #dff2fe;
+  --color-error: #ff3641;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
